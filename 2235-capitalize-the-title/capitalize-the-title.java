@@ -15,10 +15,7 @@ class Solution {
             {
                 res+=a.toLowerCase();
             }
-            else
-            {
-                res+=a;
-            }
+         
             res+=" ";
 
         }
